@@ -245,16 +245,7 @@
         "euler",
         "simple",
         1
-      ],
-      "widgets_values_named": {
-        "seed": 563228241303057,
-        "control_after_generate": "randomize",
-        "steps": 16,
-        "cfg": 1,
-        "sampler_name": "euler",
-        "scheduler": "simple",
-        "denoise": 1
-      }
+      ]
     },
     {
       "id": 8,
@@ -331,10 +322,7 @@
       },
       "widgets_values": [
         "bailey_baseline_9x16"
-      ],
-      "widgets_values_named": {
-        "filename_prefix": "image_flux3_klein_distilled_image_edit"
-      }
+      ]
     },
     {
       "id": 10,
@@ -594,11 +582,6 @@
         1360,
         1
       ],
-      "widgets_values_named": {
-        "width": 1024,
-        "height": 1024,
-        "batch_size": 1
-      },
       "title": "Output Size (768x1360)"
     },
     {
@@ -851,9 +834,6 @@
       "widgets_values": [
         false
       ],
-      "widgets_values_named": {
-        "switch": false
-      },
       "title": "Bypass Upsampler? (false=Use Upsampler, true=Raw Prompt)"
     },
     {
@@ -933,7 +913,7 @@
         "image"
       ],
       "widgets_values_named": {
-        "image": "woman_gold_earring_teal_top_portrait.png",
+        "image": "set-03-front-yard-oak-9x16.png",
         "upload": "image"
       },
       "title": "Ref 0 (<ref_image_0>): 9:16 Set Sheet (Front Yard Oak)"
@@ -974,11 +954,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "bailey_sheet1_pose2_tr.png",
+        "bailey_sheet_1_core_turnaround_pose2_tr.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "woman_gold_earring_teal_top_portrait.png",
+        "image": "bailey_sheet_1_core_turnaround_pose2_tr.png",
         "upload": "image"
       },
       "title": "Ref 1 (<ref_image_1>): Bailey (Sliced Single Pose)"
@@ -1019,11 +999,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "daniel_sheet1_pose1_tl.png",
+        "daniel_sheet_1_core_turnaround_pose1_tl.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "woman_gold_earring_teal_top_portrait.png",
+        "image": "daniel_sheet_1_core_turnaround_pose1_tl.png",
         "upload": "image"
       },
       "title": "Ref 2 (<ref_image_2>): Daniel (Sliced Single Pose)"
@@ -1068,7 +1048,7 @@
         "image"
       ],
       "widgets_values_named": {
-        "image": "woman_gold_earring_teal_top_portrait.png",
+        "image": "01-morning-panel1-clean.webp",
         "upload": "image"
       },
       "title": "Ref 3 (<ref_image_3>): Style Anchor (Any Clean Panel)"
@@ -1103,10 +1083,7 @@
       },
       "widgets_values": [
         "Create a full-bleed vertical 9:16 hand-drawn children's storybook watercolor and ink illustration in the exact linework, soft watercolor wash, and warm sunlit palette of <ref_image_0>. Use the exact wooden front porch, grassy Florida yard, wooden fence, palm trees, and giant live oak tree with hanging Spanish moss under warm golden cloudy morning skies from <ref_image_0>. On the wooden porch deck in the middle safe zone of the frame: on the left, the dark-haired man with short beard in a black t-shirt, dark jeans, and sneakers from <ref_image_2> stands full-body head-to-toe with both sneakers firmly on the wooden porch boards, smiling warmly down while holding a coiled brown rope dog leash in his left hand. On the right of the porch facing left toward him, the small black-and-tan scruffy dog from <ref_image_1> stands proudly on all four paws with both tall upright pointy ears perked high and curly tail up, looking happily up at him. Between them on the wooden porch sits a single green oak-leaf boat with a tiny upright twig mast and a folded white paper triangle sail. Keep the exact watercolor storybook style of <ref_image_3>. Zero text, zero speech bubbles, zero borders, keep characters centered away from the very top and bottom edges."
-      ],
-      "widgets_values_named": {
-        "value": "You are the prompt upsampler of an image-editing model. You see the reference image(s), attached in order (the first image, the second image, ...), and the user's short request. Expand it into ONE detailed, self-contained instruction: the caption the editing model receives together with the same images. Output only the instruction as one continuous English prose block, with no greetings, explanations, Markdown, JSON, coordinates, ids or angle-bracket tokens. Read a vague or conversational request as the most plausible edit of the supplied images.\\n\\nPick the voice by task shape. When one reference stays and gets bounded changes, write an imperative editing instruction on it (\\\"Remove the ...\\\", \\\"Change the ... to ...\\\", \\\"Zoom in on ...\\\"); a whole-image transformation opens with its scope (\\\"Convert the entire image into ...\\\", \\\"Apply a ... filter over the entire scene\\\", \\\"Horizontally flip the entire image so that ...\\\", \\\"Shift the camera viewpoint to ...\\\", then where the major elements should now be). When the references are drawn into a newly composed frame (combining subjects, a new scene, a garment, object or style donor), write a generation request (\\\"Create a photograph of ...\\\", \\\"Create an anime-style illustration of ...\\\", \\\"Generate a new image featuring ...\\\") that says what to take from each image, by ordinal, and what is newly generated.\\n\\nKeep every explicit edit, constraint, count, position, style cue and piece of wording, and decide what is left open as one concrete plan. Ground everything in what is actually visible: identify each referent unambiguously by its real appearance, never mention content that is not there, and use every image the user attached. State every end state concretely (which color, how large, which pose, which material) and give new content enough appearance to be generated. Cover the knock-on effects of the change (shadows, reflections, occlusion, perspective, scale, lighting) and say what fills a removed region. A zoom-in names what stays in frame and which neighbors are cropped out; an outpainting continues the scene in the same medium. Describe the change, not the whole scene, and close an editing instruction with one compact clause naming what stays unchanged; transferred people keep their identity, face and accessories unless asked otherwise. Transcribe on-image text verbatim in its original language inside double quotes, with line breaks as \\\\n, and match the original font, size and color when replacing it. Name recognizable public figures, brands and landmarks you can see. Directions are frame-relative; use no evaluative or quality words. Typical length is 50 to 150 words.\\n\\nOutput only the instruction."
-      }
+      ]
     }
   ],
   "links": [
