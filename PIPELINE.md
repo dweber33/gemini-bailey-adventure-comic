@@ -1,75 +1,67 @@
-# Gemini Sandbox Pipeline Runbook
+# Gemini Sandbox Pipeline Runbook — Cartoon Reels Edition
 
-This repository (`dweber33/gemini-bailey-adventure-comic`) is a **side-by-side Gemini sandbox** duplicated from Meta Muse's production repo. It lets us test and iterate on automated Gemini comic generation without ever touching Meta Muse's live workflow.
+This repository (`dweber33/gemini-bailey-adventure-comic`) is an **isolated side-by-side Gemini sandbox** producing **7-day-ahead Cartoon Reel asset packs** (`1080×1920`, clean `9:16` keyframes + structured animation/voice/SFX scripts) for Meta Muse to animate, voice, stitch, and post to Instagram Reels.
 
 ## Hard Isolation Guardrails (NEVER violate)
 1. **GitHub:** Read and write **ONLY** `dweber33/gemini-bailey-adventure-comic`. **NEVER** modify, commit to, or push to `dweber33/meta-muse-bailey-adventure-comic`.
-2. **Google Drive — Writes:** Upload outputs **ONLY** inside `BaileyAdventureGeminiSandbox` (`1TWuQjtn2PfAW2r1Sy2v5OnyHkrS1UOPQ`) → `Panels` (`1mLlEcTZVfnjN1STLvVFoK4PeZblSAY82`) → `<YYYY-MM-DD>/`. **NEVER** create, modify, move, or delete anything inside `BaileyAdventureAndFriends` (`1laQ6xjapIr_-Om-6KSXPnDPIIRX-N8SE`).
-3. **Google Drive — Reads:** Character model sheets may be downloaded **read-only** (`gdrive readonly download`) from `BaileyAdventureAndFriends`:
-   - Bailey: `1lG5KJjMX9iRcef2PvhEIfLe-pneNEzYL`
-   - Daniel: `1cu8cSFXkwGGPn47eV6HYnIogKK68YANJ`
-   - Karen: `1e71V0E_zkFU5e1QCvVBuupaE6CEo2uUD`
-   - Daisy: `1xnfqErzbikN4ukYzHQrenaTzVVDRT8yG`
-   - Toy Gator: `1xGmsguEuPNcLeV7rHmd2JxBn8Za_PuUu`
-   - Glenda: `1T5Hz7muBmWR4M92DvU8mMr9N56azyCJ2`
-   - Brad: `14B0KRA-lPbKlrPo0UhMuI6z_n26S7Yz_`
-   - Jennifer: `1HEX2FoGjf2oCGN70nPmoztTtLd_6gyaP`
-   - Andrew: `1zD-lSM74LiZDEJM1TmdOkClOpXE5BZo2`
-   - George Michael: `1EQcbfDnZccCcfsWrZXgcPsQrW7GDVDNe`
-   - Dori: `1Nfgf5lk4F-Tr4qY2LobP-HYs2jUK6wj_`
-   - Jaina: `1PZRMXr40GM5JHADJo_97KPjztWjtloXe`
-   - Kellie: `1YVWiaAyxjY5HoySCMpwT156gsl_X5ArC`
-4. **No external posting:** Do **not** message Karen or post directly to Instagram from this sandbox. Delivery is strictly via the Drive sandbox folder and `*-ready.json` manifest.
+2. **Google Drive — Writes:** Upload outputs **ONLY** inside `BaileyAdventureGeminiSandbox` (`1TWuQjtn2PfAW2r1Sy2v5OnyHkrS1UOPQ`):
+   - `SetSheets/` (`1R_NZFogiZaA2lOMWJb0lruIYNtuBf_Gj`) — reusable `1080×1920` clean background sheets
+   - `Queue/` (`1NQfRv818AjRCS5xQtbskGueA-uCaFMRx`) → `<YYYY-MM-DD>/` — daily self-contained Cartoon Reel packages
+   - **NEVER** create, modify, move, or delete anything inside `BaileyAdventureAndFriends` (`1laQ6xjapIr_-Om-6KSXPnDPIIRX-N8SE`).
+3. **Google Drive — Read-Only References:**
+   - **Character Model Sheets** (`BaileyAdventureAndFriends`, read-only):
+     - Bailey: `1lG5KJjMX9iRcef2PvhEIfLe-pneNEzYL`
+     - Daniel: `1cu8cSFXkwGGPn47eV6HYnIogKK68YANJ`
+     - Karen: `1e71V0E_zkFU5e1QCvVBuupaE6CEo2uUD`
+     - Daisy: `1xnfqErzbikN4ukYzHQrenaTzVVDRT8yG`
+     - Toy Gator: `1xGmsguEuPNcLeV7rHmd2JxBn8Za_PuUu`
+     - Glenda: `1T5Hz7muBmWR4M92DvU8mMr9N56azyCJ2`
+     - Brad: `14B0KRA-lPbKlrPo0UhMuI6z_n26S7Yz_`
+     - Jennifer: `1HEX2FoGjf2oCGN70nPmoztTtLd_6gyaP`
+     - Andrew: `1zD-lSM74LiZDEJM1TmdOkClOpXE5BZo2`
+     - George Michael: `1EQcbfDnZccCcfsWrZXgcPsQrW7GDVDNe`
+     - Dori: `1Nfgf5lk4F-Tr4qY2LobP-HYs2jUK6wj_`
+     - Jaina: `1PZRMXr40GM5JHADJo_97KPjztWjtloXe`
+     - Kellie: `1YVWiaAyxjY5HoySCMpwT156gsl_X5ArC`
+   - **Reusable 9:16 Set Sheets** (`BaileyAdventureGeminiSandbox/SetSheets/`):
+     - `set-01-bedroom-9x16.png`: `1IK0y8BYrOaeDMn60lP057RQnFh5ZlLNg`
+     - `set-02-living-room-tree-9x16.png`: `1gpa0ygtnDftAFJi4mgKbrmArD0KzRwx3`
+     - `set-03-front-yard-oak-9x16.png`: `1AcKfo1z1kUNYxMMBYkHk3rQ6otyNM49Y`
+     - `set-04-park-pond-9x16.png`: `1NeAzE2Lj-nYeMaJ6y3erTEwmfPsZIhXN`
+     - `set-05-golf-fairway-9x16.png`: `1kwfTmpq-tOLEDobPz3UU8pjJawRB9UCF`
+4. **No external posting:** Gemini NEVER messages Karen or posts to Instagram. Writing `episode.json` (`"qa_passed": true`) **last** into `Queue/<YYYY-MM-DD>/` is the atomic handoff signal for Meta Muse.
 
 ---
 
-## Every Scheduled Run (`morning` / `midday` / `evening`)
+## Rolling 7-Day Buffer Cadence (Quota-Safe!)
+- Image generation has a rolling quota of roughly **~12–13 images per ~5-hour window**.
+- Therefore, **NEVER** try to batch-generate 7 full days in one turn.
+- Instead, run **1× per day** (e.g., 9:00 a.m. ET):
+  1. Check `weekly-plan.md` and `Queue/` for the next 7 dates (`today+1` through `today+7`).
+  2. If fewer than 7 future days are planned in `weekly-plan.md`, check the 7-day Kissimmee, FL (`34747`) forecast and plan the next 7-day story slate (7 distinct arc shapes, old friends first, holiday countdowns, callbacks).
+  3. Pick the **earliest unbuilt future date** in the 7-day window and generate **1 complete episode** (**8 clean `9:16` keyframes + 1 `9:16` cover = 9 images**, comfortably under the rolling quota with room for 2–3 QA fix retries).
 
-1. **Sync sandbox repo:**
-   - Run `git pull --rebase` in `/home/antigravity/dweber33/gemini-bailey-adventure-comic`.
-   - Read the entire `story-bible.md` (plus `characters.md` / `arc-log.md` if needed for callbacks).
-2. **Live Kissimmee weather:**
-   - Search current weather + sunrise/sunset for **Kissimmee, FL 34747**.
-   - Format footer: `<Conditions> <temp>°F at <6 a.m.|noon|6 p.m.> · sunrise <time> · Kissimmee, FL`.
-3. **Plan the story:**
-   - **Morning (5:45 a.m. ET):** Plan all 3 chapters in `story-bible.md` → `Today's plan`, answering every item of the **Story check** (enforce 7-day shape/setting/character rotation, old friends first, open threads, callbacks, no retired tics).
-   - **Midday (11:45 a.m. ET) & Evening (5:45 p.m. ET):** Follow `Today's plan` (adjust only for weather or Daniel's notes in `story-bible.md`).
-4. **Script & Strict Anapestic Tetrameter:**
-   - 6 panels (Hook → Build → Build → Turn → Peak → Button).
-   - Max 2 speech/thought bubbles per panel; at least 1 panel with **no dialogue** (SFX only).
-   - Every spoken/thought bubble = **1 strict 12-syllable anapestic tetrameter line** (da-da-**DUM** ×4, stresses on 3/6/9/12), rhyming in **exact couplets** (Dr. Seuss feel). Read every line aloud and count syllables before drawing.
-5. **Generate 6 standalone 1:1 panels (panels-first):**
-   - Download the needed Sheet 1 model sheets (up to 3 per panel) read-only from `BaileyAdventureAndFriends` into a local scratch directory.
-   - Generate each panel (`AspectRatio: "1:1"`) as a **borderless full-bleed square illustration without a baked-in title** so `assemble_strip.py --scene-titles ...` renders all 6 scene titles and ink borders identically! *(Alternatively, if generating panels with titles baked in, specify consistent placement across all 6 panels.)*
-   - Save panels as:
-     - Morning: `01-morning-panel1.png` … `06-morning-panel6.png`
-     - Midday: `07-midday-panel1.png` … `12-midday-panel6.png`
-     - Evening: `13-evening-panel1.png` … `18-evening-panel6.png`
-6. **Full-size Pre-Posting Check (strict QA loop):**
-   - Open **every** standalone panel at full resolution and audit every item from `story-bible.md`:
-     1. Exact spelling & legibility of every word; strict anapestic tetrameter beat & exact rhyme.
-     2. Every bubble tail points unambiguously to its speaker (list each bubble one by one).
-     3. Exactly 1 Bailey per panel, **4 countable legs**, **2 big upright pointy ears** (even asleep).
-     4. Every human full-body head-to-toe with both feet in shoes on the right surface (never in water, never cut off).
-     5. Every friend matches their species features (e.g., Daisy has beak, feather tuft, webbed feet, **no ears**; exactly 1 Toy Gator if present).
-     6. Real wooden human bed with green checkered blanket in morning Panel 1 (never a dog bed).
-     7. Panel-to-panel position, prop, light, and cause-and-effect continuity (1→2→3→4→5→6).
-   - If **any** panel fails: regenerate **that panel only** (or fix tiny text/tails with PIL) and re-check at full size until all 6 pass.
-7. **Assemble strip (& evening cover/contact sheet):**
-   ```bash
-   python3 assemble_strip.py strip \
-     --panels 01-morning-panel1.png ... 06-morning-panel6.png \
-     --scene-titles "Title 1" "Title 2" "Title 3" "Title 4" "Title 5" "Title 6" \
-     --title "<Arc Title> — <Chapter Title>" \
-     --footer "<Weather Footer>" \
-     --out strip-YYYY-MM-DD-morning.png
-   ```
-   - Inspect the assembled strip visually to verify the single-line header, alignment, borders, and footer.
-   - **Evening run only:** also generate `00-cover-<slug>.png` (1:1 cover with Bailey Sheet 1 + arc title, verified clean), download the day's morning & midday panels from the Drive date folder if needed, build `contact-sheet.png` via `assemble_strip.py contact-sheet`, and write a fresh 2–4 sentence Instagram caption (`caption.txt`).
-8. **Upload to Google Drive Sandbox:**
-   - Find or create subfolder `<YYYY-MM-DD>` inside `BaileyAdventureGeminiSandbox/Panels` (`1mLlEcTZVfnjN1STLvVFoK4PeZblSAY82`).
-   - Upload the 6 standalone panels, the assembled strip (and on evening: cover, `contact-sheet.png`, `caption.txt`).
-   - Write and upload `<chapter>-ready.json` **LAST** via `assemble_strip.py ready`.
-9. **Update sandbox GitHub repo:**
-   - Update `story-bible.md`, `arc-log.md`, `characters.md` (if changed), and `production-log.md` per **After each strip** in `story-bible.md`.
-   - Commit and push to `dweber33/gemini-bailey-adventure-comic`.
+---
+
+## Episode Production Steps (1 Unified Daily Cartoon Reel, ~40–50s)
+
+1. **Sync sandbox repo:** `git pull --rebase` in `/home/antigravity/dweber33/gemini-bailey-adventure-comic`. Read `story-bible.md`, `weekly-plan.md`, `characters.md`, and `voice-bible.md`.
+2. **Script 8 shots in `episode.json`** (see `examples/episode-2026-12-06.json`):
+   - Format: **8 shots** (~4.5–5.5s each = **~40–45s total**), covering Hook → Build → Turn → Peak → Heart → Loop-friendly Button.
+   - Audio style: **Narrator + Character dialogue**, every line in **strict 12-syllable anapestic tetrameter** (da-da-**DUM** ×4, stresses on 3/6/9/12), rhyming in **exact couplets** (4 couplets across 8 shots).
+   - Every shot specifies `keyframe_file`, `duration_sec`, `camera_move`, `motion_prompt` (including screen direction / continuity), `continuity`, `audio` (`speaker`, `voice_cue` from `voice-bible.md`, `line`, `sfx`, `music_mood`), and `caption_text`.
+3. **Generate clean `9:16` keyframes + `9:16` cover:**
+   - Pass **up to 2 character model sheets + 1 Set Sheet** (`<= 3` reference images per call) at `AspectRatio: "9:16"`.
+   - Keyframes (`shot-01-clean.png` … `shot-08-clean.png`): **strictly ZERO text, ZERO speech bubbles, ZERO borders**, full-bleed, with main characters framed inside Instagram's middle safe zone (away from top 14%, bottom 24%, right 16%).
+   - Cover (`00-cover.png`): Bailey + co-star in the day's hero scene with large storybook title centered cleanly inside the safe zone.
+4. **Full-size Visual QA + Safe-Zone Check:**
+   - Normalize every asset to exact `1080×1920` via `python3 build_reel_package.py normalize`.
+   - Open EVERY shot at full size and verify: 1 Bailey per shot, **4 countable legs**, **2 tall upright pointy ears**, humans full-body on dry ground with shoes visible, Daisy has NO ears (beak + green feather tuft + webbed feet), zero baked text/bubbles on clean shots, prop/lighting continuity across all 8 cuts.
+   - Regenerate any failing shot individually until all pass.
+   - Run `python3 build_reel_package.py qa-sheet --dir <ep_dir>` to validate `episode.json` and build `qa-contact-sheet.png` (with Instagram Reels Safe-Zone overlays). Inspect the QA sheet to confirm no key faces/props sit in the red UI exclusion zones.
+5. **Upload to Google Drive Sandbox (`Queue/<YYYY-MM-DD>/`):**
+   - Create folder `<YYYY-MM-DD>` inside `Queue` (`1NQfRv818AjRCS5xQtbskGueA-uCaFMRx`).
+   - Upload `00-cover.png`, `shot-01-clean.png` … `shot-08-clean.png`, `qa-contact-sheet.png`.
+   - Upload **`episode.json` LAST** (only after `validate` passes and `qa_passed: true`) so Meta Muse never pulls an incomplete folder.
+6. **Update sandbox GitHub repo:**
+   - Mark the date ✅ Queued in `weekly-plan.md`, update `story-bible.md` / `arc-log.md` / `production-log.md`, and push to `dweber33/gemini-bailey-adventure-comic`.

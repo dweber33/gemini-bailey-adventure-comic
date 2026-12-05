@@ -1,7 +1,7 @@
-# Bailey's Adventures — Gemini Sandbox
+# Bailey's Adventures — Gemini Cartoon Reels Sandbox
 
 > [!IMPORTANT]
-> **Isolated Side-by-Side Sandbox:** This repository (`dweber33/gemini-bailey-adventure-comic`) is a standalone duplicate of Meta Muse's production repo (`dweber33/meta-muse-bailey-adventure-comic`). All Gemini experiments and scheduled runs write **only** to this repo and to the separate Google Drive folder `BaileyAdventureGeminiSandbox` — never touching Meta Muse's live workflow. See [`PIPELINE.md`](PIPELINE.md) and [`assemble_strip.py`](assemble_strip.py).
+> **Isolated Side-by-Side Sandbox:** This repository (`dweber33/gemini-bailey-adventure-comic`) is a standalone duplicate of Meta Muse's production repo (`dweber33/meta-muse-bailey-adventure-comic`), adapted for a **Rolling 7-Day Instagram Cartoon Reels pipeline** (`1080×1920` clean keyframes + `episode.json` animation/voice/SFX scripts). All Gemini runs write **only** to this repo and `BaileyAdventureGeminiSandbox` on Google Drive — never touching Meta Muse's live workflow. See [`PIPELINE.md`](PIPELINE.md), [`weekly-plan.md`](weekly-plan.md), [`voice-bible.md`](voice-bible.md), [`build_reel_package.py`](build_reel_package.py), and [`examples/episode-2026-12-06.json`](examples/episode-2026-12-06.json).
 
 The story home for Bailey — Daniel and Karen's small black-and-tan scruffy dog
 with the big pointy ears — and her daily comic strip.

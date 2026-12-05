@@ -1,0 +1,216 @@
+{
+  "pipeline": "gemini-bailey-cartoon-reels-sandbox",
+  "schema_version": "1.0",
+  "date": "2026-12-06",
+  "arc_title": "Admiral Daisy's Voyage",
+  "shape": "Point of view (Daisy & Bailey)",
+  "cast": ["Bailey", "Daisy the Duck", "Daniel", "Karen"],
+  "settings": ["set-01-bedroom-9x16.png", "set-03-front-yard-oak-9x16.png", "set-04-park-pond-9x16.png"],
+  "weather_forecast": "Partly cloudy, 70°F morning to 86°F afternoon, sunrise 7:03 a.m., Kissimmee, FL",
+  "target_aspect_ratio": "9:16",
+  "target_resolution": "1080x1920",
+  "total_duration_sec": 42.0,
+  "cover_file": "00-cover.png",
+  "instagram_caption": "Captain Bailey built an oak-leaf ship at dawn — only to discover Admiral Daisy had plans of her own at the pond. 🐾⛵🦆 Two captains, one sunny Florida morning, and a race along the reeds! Follow @baileyweberadventures for Bailey's daily animated stories.",
+  "hashtags": ["#BaileysAdventures", "#ScruffyDog", "#AnimatedStory", "#DogCartoon", "#KissimmeeFL"],
+  "status": "partial_sample_shots_01_02_generated_pending_image_quota",
+  "qa_passed": false,
+  "shots": [
+    {
+      "shot_id": "01",
+      "beat": "Hook — Dawn Plan",
+      "chapter": "morning",
+      "keyframe_file": "shot-01-clean.png",
+      "set_sheet": "set-01-bedroom-9x16.png",
+      "duration_sec": 5.0,
+      "camera_move": "Gentle slow push-in toward Bailey and Daniel in the sunlit bedroom",
+      "motion_prompt": "Bailey wags her curly tail eagerly beside the tiny white paper sail while glancing toward Daniel; Daniel stretches his arms wide with a warm sleepy yawn and smile; Karen breathes gently asleep under the green checkered blanket; soft morning light sways across the palm leaves outside the window.",
+      "continuity": {
+        "bailey_pos": "center-left facing right toward Daniel",
+        "props": ["gold golf ball beside pillow (Dec 2 callback)", "folded white paper triangle sail"],
+        "lighting": "warm golden-cloudy Florida dawn"
+      },
+      "audio": {
+        "speaker": "Narrator",
+        "voice_cue": "Warm, whimsical storybook narrator, bright Seuss rhythm",
+        "line": "When the morning broke warm in the bedroom so bright,",
+        "rhyme_group": "A1",
+        "sfx": ["soft Florida morning birds outside", "bedsheet rustle", "gentle happy tail thump"],
+        "music_mood": "playful waking acoustic pizzicato"
+      },
+      "caption_text": "When the morning broke warm in the bedroom so bright,"
+    },
+    {
+      "shot_id": "02",
+      "beat": "Build — The Leaf-Boat",
+      "chapter": "morning",
+      "keyframe_file": "shot-02-clean.png",
+      "set_sheet": "set-03-front-yard-oak-9x16.png",
+      "duration_sec": 5.0,
+      "camera_move": "Subtle tilt-down from Daniel's amused smile to Bailey and the oak-leaf boat on the porch",
+      "motion_prompt": "Bailey puffs her chest out proudly and taps one front paw near the green oak-leaf boat; the tiny white paper sail flutters lightly in the warm breeze; Daniel chuckles warmly while lightly swinging the coiled leash in his left hand; Spanish moss on the live oak sways gently behind them.",
+      "continuity": {
+        "bailey_pos": "center-right on wooden porch facing left toward Daniel",
+        "props": ["green oak-leaf boat with upright twig mast and white paper sail", "coiled leash in Daniel's hand"],
+        "lighting": "warm cloudy-golden Florida morning"
+      },
+      "audio": {
+        "speaker": "Bailey",
+        "voice_cue": "Bright, earnest, proud small-dog voice (youthful feminine timbre)",
+        "line": "I have built me a boat, and the sail is just right!",
+        "rhyme_group": "A2",
+        "sfx": ["crisp dry oak leaf rustle", "light leash clink", "happy little bark"],
+        "music_mood": "bouncy adventurous woodwind & pizzicato"
+      },
+      "caption_text": "“I have built me a boat, and the sail is just right!”"
+    },
+    {
+      "shot_id": "03",
+      "beat": "Build — The Big Launch",
+      "chapter": "morning",
+      "keyframe_file": "shot-03-clean.png",
+      "set_sheet": "set-04-park-pond-9x16.png",
+      "duration_sec": 5.0,
+      "camera_move": "Smooth slow pan left-to-right following the leaf-boat gliding onto the pond",
+      "motion_prompt": "Bailey leans eagerly forward from the dry grassy bank as the green oak-leaf boat glides smoothly out onto the sparkling pond water with gentle ripples; Daniel smiles from the dry grass behind holding the slack leash; cattails sway softly in the morning breeze.",
+      "continuity": {
+        "bailey_pos": "center on dry grassy bank facing right toward pond",
+        "props": ["oak-leaf boat floating on pond", "slack leash in Daniel's hand"],
+        "lighting": "warm peach-gold Florida sunrise over pond"
+      },
+      "audio": {
+        "speaker": "Daniel",
+        "voice_cue": "Relaxed, warm, gently amused male baritone",
+        "line": "Look, it glides past the reeds with no captain inside!",
+        "rhyme_group": "B1",
+        "sfx": ["soft water lap", "reeds rustling"],
+        "music_mood": "light gliding flute melody"
+      },
+      "caption_text": "“Look, it glides past the reeds with no captain inside!”"
+    },
+    {
+      "shot_id": "04",
+      "beat": "Turn — Daisy POV",
+      "chapter": "midday",
+      "keyframe_file": "shot-04-clean.png",
+      "set_sheet": "set-04-park-pond-9x16.png",
+      "duration_sec": 5.5,
+      "camera_move": "Playful quick push-in at water level as Daisy hops onto the floating leaf-boat",
+      "motion_prompt": "Daisy pops cheerfully up from the lily pads and hops lightly onto the green oak-leaf boat beside the white sail; the leaf bobs playfully with bright water droplets and concentric ripples; Daisy beams happily toward the left bank.",
+      "continuity": {
+        "daisy_pos": "center on floating oak-leaf boat facing left",
+        "props": ["oak-leaf boat with white sail"],
+        "lighting": "bright golden morning light on water"
+      },
+      "audio": {
+        "speaker": "Daisy",
+        "voice_cue": "Bubbly, splashy, cheerful upbeat duck voice with bright quack",
+        "line": "Quack, hello! Did you bring me a boat I can ride?",
+        "rhyme_group": "B2",
+        "sfx": ["cheerful duck quack", "playful water splash"],
+        "music_mood": "comic upbeat marimba & strings"
+      },
+      "caption_text": "“Quack, hello! Did you bring me a boat I can ride?”"
+    },
+    {
+      "shot_id": "05",
+      "beat": "Comedic Clash",
+      "chapter": "midday",
+      "keyframe_file": "shot-05-clean.png",
+      "set_sheet": "set-04-park-pond-9x16.png",
+      "duration_sec": 5.0,
+      "camera_move": "Steady two-shot with subtle energetic camera bounce on Bailey's line",
+      "motion_prompt": "Bailey puffs her chest out dramatically on the dry grassy bank with ears perked high and tail wagging fast despite her mock-indignant captain stance; across the water edge, Daisy raises one green wing in a cheeky admiral salute aboard the leaf-boat.",
+      "continuity": {
+        "bailey_pos": "center-left on dry bank facing right",
+        "daisy_pos": "center-right on leaf-boat facing left",
+        "props": ["oak-leaf boat with white sail"],
+        "lighting": "bright Florida midday sunshine"
+      },
+      "audio": {
+        "speaker": "Bailey",
+        "voice_cue": "Plucky, mock-indignant turning warmly affectionate small-dog voice",
+        "line": "Hey, I'm Captain, not you — though I'm glad you are here!",
+        "rhyme_group": "C1",
+        "sfx": ["playful little woof", "happy tail wag"],
+        "music_mood": "cheeky playful clarinet & strings"
+      },
+      "caption_text": "“Hey, I’m Captain, not you — though I’m glad you are here!”"
+    },
+    {
+      "shot_id": "06",
+      "beat": "Peak — Shore & Sail Race",
+      "chapter": "midday",
+      "keyframe_file": "shot-06-clean.png",
+      "set_sheet": "set-04-park-pond-9x16.png",
+      "duration_sec": 5.5,
+      "camera_move": "Energetic tracking pan moving left-to-right alongside Bailey and Daisy",
+      "motion_prompt": "Bailey dashes joyfully left-to-right along the dry green grassy bank with ears tall and paws kicking tiny blades of grass; beside her on the pond, Admiral Daisy leans forward excitedly as the white paper sail puffs with breeze and the leaf-boat zips across the rippling water.",
+      "continuity": {
+        "bailey_pos": "center-left running left-to-right on bank",
+        "daisy_pos": "center-right sailing left-to-right on pond",
+        "props": ["oak-leaf boat with puffed white sail"],
+        "lighting": "bright warm Florida afternoon sun"
+      },
+      "audio": {
+        "speaker": "Daisy",
+        "voice_cue": "Excited, giggling, competitive cheerful duck voice",
+        "line": "Then I'm Admiral Daisy! Come race while I steer!",
+        "rhyme_group": "C2",
+        "sfx": ["breeze whoosh in tiny sail", "joyful paws pattering on grass", "happy quacks"],
+        "music_mood": "upbeat galloping storybook chase theme"
+      },
+      "caption_text": "“Then I’m Admiral Daisy! Come race while I steer!”"
+    },
+    {
+      "shot_id": "07",
+      "beat": "Heart — Golden Sunset Rest",
+      "chapter": "evening",
+      "keyframe_file": "shot-07-clean.png",
+      "set_sheet": "set-04-park-pond-9x16.png",
+      "duration_sec": 5.5,
+      "camera_move": "Warm slow pull-back revealing golden-amber sunset reflections across the pond",
+      "motion_prompt": "Sunset clouds glow amber and rose across the pond water; Bailey sits happily on the grassy bank beside the gently resting oak-leaf boat while Daisy floats close beside the shore nodding warmly; warm evening fireflies begin to twinkle near the cattails.",
+      "continuity": {
+        "bailey_pos": "center-left on dry bank facing pond",
+        "daisy_pos": "center-right floating beside leaf-boat (no bread!)",
+        "props": ["oak-leaf boat moored at bank"],
+        "lighting": "golden-amber and soft rose Florida sunset"
+      },
+      "audio": {
+        "speaker": "Narrator",
+        "voice_cue": "Warm, tender storybook narrator slowing gently for sunset heart beat",
+        "line": "So they raced by the reeds 'til the sky turned to gold,",
+        "rhyme_group": "D1",
+        "sfx": ["gentle evening water ripples", "soft dusk crickets"],
+        "music_mood": "warm acoustic guitar & mellow strings"
+      },
+      "caption_text": "So they raced by the reeds ’til the sky turned to gold,"
+    },
+    {
+      "shot_id": "08",
+      "beat": "Button — Starry Goodnight",
+      "chapter": "evening",
+      "keyframe_file": "shot-08-clean.png",
+      "set_sheet": "set-04-park-pond-9x16.png",
+      "duration_sec": 5.5,
+      "camera_move": "Gentle slow crane-up toward the first twinkling stars over the pond",
+      "motion_prompt": "Under an indigo twilight sky with the first twinkling stars, Bailey stands proudly on all four paws on the bank wagging her tail goodbye while Daisy waves one green wing from her lily pad beside the anchored oak-leaf sailboat; stars sparkle softly in the water reflection.",
+      "continuity": {
+        "bailey_pos": "center-left on dry grassy bank facing pond",
+        "daisy_pos": "center-right waving from lily pad beside oak-leaf boat",
+        "props": ["oak-leaf boat anchored by lily pad"],
+        "lighting": "magical early-evening indigo twilight with twinkling stars"
+      },
+      "audio": {
+        "speaker": "Narrator",
+        "voice_cue": "Cozy, twinkling storybook closing cadence",
+        "line": "With two captains, one pond, and a quest to be told.",
+        "rhyme_group": "D2",
+        "sfx": ["soft star twinkle chime", "gentle night cricket"],
+        "music_mood": "warm resolving lullaby chord"
+      },
+      "caption_text": "With two captains, one pond, and a quest to be told."
+    }
+  ]
+}
