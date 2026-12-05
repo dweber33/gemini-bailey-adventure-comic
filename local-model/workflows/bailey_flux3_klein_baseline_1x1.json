@@ -347,9 +347,6 @@
       "widgets_values": [
         "## Bailey's Adventures \u2014 Zero-Training Baseline (1:1 Comic Panel)\n- **Model:** FLUX 3 Image Klein Distilled (`int8-convrot`, 16 steps, CFG 1.0) \u2014 runs natively on RTX 5070 Ti (16 GB) with **zero custom nodes**.\n- **Refs:** Load **single-pose cropped PNGs** (use `slice_sheets.py` \u2014 do NOT feed raw 2x2 grids or characters may clone).\n- **Baseline Comparison:** This default prompt recreates `Panels/2026-12-04/01-morning-panel1-clean.webp` so you can compare directly against NanoBanana.\n- **Tip:** Leave `Bypass Upsampler?` at `false` first, then toggle `true` to compare Qwen3.5-expanded vs raw prompt."
       ],
-      "widgets_values_named": {
-        "text": "## FLUX 3 Image Klein: editing\n\nSame files and sampler settings as text-to-image (50 steps, cfg 3.5, euler / simple).\n\n**References**: plug more input image to the `Set Reference Multi Latent` node, the first one is `<ref_image_0>` in the prompt, the next `<ref_image_1>`, and so on. Add every reference to **both** the positive and the negative, as the reference pipeline does.\n\n**Size**: the reference is scaled to ~1 MP here and the output latent takes its size. BFL's pipeline keeps references at native size (up to ~16 MP): raise the megapixels for more reference detail at a higher cost.\n\n**Prompting**: write a full caption of the result, with the edit folded in."
-      },
       "color": "#222",
       "bgcolor": "#000"
     },
@@ -543,9 +540,6 @@
       "widgets_values": [
         "**Aspect Ratio:** Change `Output Size` (`1024x1024` for 1:1 panels, `768x1360` or `1088x1920` for 9:16 Reels).\n**Seed:** Fixed at `4202026` for repeatable A/B testing \u2014 switch to `randomize` to explore variations.\n**Unplug unused refs:** Disconnect any `LoadImage` you don't need for a shot so it isn't encoded."
       ],
-      "widgets_values_named": {
-        "text": "Use `Empty Flux 2 Latent` node to customize image size\n\n`Create Bounding Boxes` node for node for creating prompts for precise editing"
-      },
       "color": "#222",
       "bgcolor": "#000",
       "title": "Quick Tweaks"
